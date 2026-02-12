@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    /* Dasar Kompilasi */
+    "target": "es2016",
+    "module": "commonjs",             /* Kita pakai CommonJS biar cocok sama ts-node */
+    "rootDir": "./src",
+    "outDir": "./dist",
+    
+    /* Agar import express bisa jalan lancar */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Aturan Strict (Tapi tidak se-galak verbatimModuleSyntax) */
+    "strict": true,
+    "skipLibCheck": true,             /* Abaikan error di file library orang lain */
+    
+    /* INI KUNCINYA: Matikan fitur yang bikin error tadi */
+    "verbatimModuleSyntax": false
+  }
+}
